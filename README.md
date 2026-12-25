@@ -1,5 +1,5 @@
 # Hey 👋 I'm Meriam!
-🎓 I'm currently a Software Engineering student at EPI Sousse, Tunisia  <br>💻 I'm passionate about **Web Development** especially the **Backend** side  <br>☁️ I have an interest in **DevOps, Cloud, and System Architecture**  <br>📬 Reach me at: meriamsouiai@gmail.com  
+🎓 I'm a Software Engineering  <br>💻 I'm passionate about **Web Development** especially the **Backend** side  <br>☁️ I have an interest in **DevOps, Cloud, and System Architecture**  <br>📬 Reach me at: meriamsouiai@gmail.com  
 <br>
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/shryfaaaa) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/s.o.u.a.i) 
 
